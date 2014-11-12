@@ -1,6 +1,6 @@
 Space Blok utilises the open-source [BEPUphysics library](http://bepu.squarespace.com/) to provide 3D simulation and realistic collision handling for the game objects.
 
-![Game view](https://github.com/nokia-developer/space-blok-wp/raw/master/doc/screenshots/game_view.jpg)
+![Game view](https://github.com/Microsoft/space-blok-wp/raw/master/doc/screenshots/game_view.jpg)
 
 * See the game in action here: http://www.youtube.com/watch?v=Wy9dwkXtjeo
 * The Qt port of the game can be found here: [Space Blok Qt](https://github.com/nokia-developer/space-blok-qt).
@@ -44,15 +44,15 @@ space.Add(ballEntity);
 This creates a 0.5 radius sphere to the origo of space with a mass of 1.0f. The ball is added to the space, allowing BEPUphysics to move the ball on each 'tick'.
 
 To check how the simulation of the Sphere entity and updating of the position of the ball's graphical representation is done in Space Blok, see the following code files:
-* [Ball.cs](https://github.com/nokia-developer/space-blok-wp/blob/master/src/Blok/BlokGameObjects/GamePlatforms/Ball.cs)
-* [DrawableComponent](https://github.com/nokia-developer/space-blok-wp/blob/master/src/Blok/BlokGameObjects/DrawableComponent.cs)
-* [Platform.cs](https://github.com/nokia-developer/space-blok-wp/blob/master/src/Blok/BlokGameObjects/GamePlatforms/Platform.cs)
+* [Ball.cs](https://github.com/Microsoft/space-blok-wp/blob/master/src/Blok/BlokGameObjects/GamePlatforms/Ball.cs)
+* [DrawableComponent](https://github.com/Microsoft/space-blok-wp/blob/master/src/Blok/BlokGameObjects/DrawableComponent.cs)
+* [Platform.cs](https://github.com/Microsoft/space-blok-wp/blob/master/src/Blok/BlokGameObjects/GamePlatforms/Platform.cs)
 
 More information about using BEPUphysics can be found at their website (http://bepu.squarespace.com/). The documentation for the library can be found here: http://bepuphysics.codeplex.com/documentation
 
 ### Multitouch support
 
-Multitouch support is implemented into the `HandleInput` method of [Platform.cs](https://github.com/nokia-developer/space-blok-wp/blob/master/src/Blok/BlokGameObjects/GamePlatforms/Platform.cs). Here is the simplified version of the method:
+Multitouch support is implemented into the `HandleInput` method of [Platform.cs](https://github.com/Microsoft/space-blok-wp/blob/master/src/Blok/BlokGameObjects/GamePlatforms/Platform.cs). Here is the simplified version of the method:
 
 ```cpp
 public void HandleInput(InputState input)
